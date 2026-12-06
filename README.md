@@ -1,5 +1,7 @@
 # Gullak
 
+[![Android CI](https://github.com/shiv-eng/gullak/actions/workflows/android.yml/badge.svg)](https://github.com/shiv-eng/gullak/actions/workflows/android.yml)
+
 Gullak is an AI goal-savings planner, built as an Android prototype for the Paytm Build for India AI Hackathon. It
 sits on top of mocked versions of Paytm Gold, Paytm Money and UPI AutoPay.
 
